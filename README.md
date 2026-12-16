@@ -12,6 +12,22 @@ A simple calendar application developed for the logistics department to manage d
 - User-friendly interface for scheduling
 - Enhances logistics planning
 
+## Screenshots
+
+All data in the screenshots is made up.
+
+### List view
+
+Deliveries and dispatches of the month in one list.
+
+![List view](Screenshots/list-view.png)
+
+### Day view
+
+Everything planned for the selected day.
+
+![Day view](Screenshots/day-view.png)
+
 ## Technologies Used
 
 - **Frameworks:** CDNXL Hydra, .NET Framework
